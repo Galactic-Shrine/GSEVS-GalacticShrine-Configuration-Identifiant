@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Configuration-Identifiant`
 
 Reads identifier settings from GsC for the integrated identifier module.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation

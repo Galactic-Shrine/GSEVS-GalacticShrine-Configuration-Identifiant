@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Configuration-Identifiant`
 
 Lit les réglages d’identification depuis GsC pour le module intégré.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation
